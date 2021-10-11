@@ -1,1 +1,1 @@
-Welcome to the -__ wiki!
+Welcome to the Study-python-is-becoming-better wiki!
