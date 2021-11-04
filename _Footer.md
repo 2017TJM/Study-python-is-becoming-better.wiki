@@ -1,1 +1,1 @@
-[GAN知识体系](https://github.com/2017TJM/Study-python-is-becoming-better/blob/main/GAN%E5%AE%9E%E6%88%98.png)
+![GAN知识体系](https://github.com/2017TJM/Study-python-is-becoming-better/blob/main/GAN%E5%AE%9E%E6%88%98.png)
